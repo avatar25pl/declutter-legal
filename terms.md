@@ -24,9 +24,11 @@ The app helps you review your photo library and free up storage: it finds duplic
 - When moving files to another cloud, the upload is done by the provider's app. The app deletes originals only after the provider reports the upload as complete or after you confirm it yourself. We are not responsible for the services of third-party cloud providers.
 - We recommend keeping a backup of photos and videos that matter to you.
 
-## 4. Subscription (Declutter Pro)
+## 4. Free version and subscription (Declutter Pro)
 
-Some features may require a paid subscription ("Pro"). If you buy it:
+The app is free to download. Scanning the library, browsing, reviewing and selecting items are always free. With the free version you can remove up to 100 items in total — an item counts when it leaves your Photos library: when it is deleted, when a Live Photo is converted, or when the original is deleted after compressing a video or moving it to another cloud. The counter is kept on your device.
+
+Declutter Pro is an auto-renewable subscription that removes this limit. It is offered with monthly and yearly periods; the price, the period and any free trial are shown in the app before you buy. If you buy it:
 
 - Payment is charged to your Apple Account when you confirm the purchase.
 - The subscription renews automatically for the same period and price unless you cancel it at least 24 hours before the end of the current period. Your account is charged for renewal within 24 hours before the end of the period.
@@ -79,9 +81,11 @@ Aplikacja pomaga przejrzeć bibliotekę zdjęć i zwolnić miejsce: znajduje dup
 - Przy przenoszeniu do innej chmury pliki wysyła aplikacja dostawcy. Aplikacja usuwa oryginały dopiero wtedy, gdy dostawca zgłosi zakończenie wysyłania lub gdy sam to potwierdzisz. Nie odpowiadamy za usługi zewnętrznych dostawców chmury.
 - Zalecamy przechowywanie kopii zapasowej ważnych dla Ciebie zdjęć i filmów.
 
-## 4. Subskrypcja (Declutter Pro)
+## 4. Wersja darmowa i subskrypcja (Declutter Pro)
 
-Niektóre funkcje mogą wymagać płatnej subskrypcji („Pro”). Jeśli ją wykupisz:
+Aplikację można pobrać za darmo. Skanowanie biblioteki, przeglądanie i zaznaczanie są zawsze darmowe. W wersji darmowej możesz usunąć łącznie do 100 elementów — element liczy się, gdy znika z biblioteki Zdjęć: gdy zostanie usunięty, gdy Live Photo zostanie zamienione na zwykłe zdjęcie albo gdy oryginał zostanie usunięty po kompresji filmu lub przeniesieniu do innej chmury. Licznik jest przechowywany na Twoim urządzeniu.
+
+Declutter Pro to automatycznie odnawiana subskrypcja, która znosi ten limit. Jest dostępna w okresie miesięcznym i rocznym; cena, okres i ewentualny bezpłatny okres próbny są widoczne w aplikacji przed zakupem. Jeśli ją wykupisz:
 
 - Płatność zostanie pobrana z Twojego konta Apple po potwierdzeniu zakupu.
 - Subskrypcja odnawia się automatycznie na ten sam okres i w tej samej cenie, chyba że anulujesz ją co najmniej 24 godziny przed końcem bieżącego okresu. Opłata za odnowienie jest pobierana w ciągu 24 godzin przed końcem okresu.

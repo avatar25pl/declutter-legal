@@ -23,7 +23,7 @@ The app asks for access to your Photos library so it can find duplicates, simila
 
 ## Data stored on your device
 
-To work faster, the app keeps on your device: the results of the photo analysis (a cache), your settings, the list of items you chose to keep, statistics of space freed, and records of files you moved to another cloud. This data never leaves your device and is removed when you delete the app. You can also clear the analysis cache in the app's settings.
+To work faster, the app keeps on your device: the results of the photo analysis (a cache), your settings, the list of items you chose to keep, statistics of space freed, the number of items removed with the free version, and records of files you moved to another cloud. This data never leaves your device and is removed when you delete the app. You can also clear the analysis cache in the app's settings.
 
 ## Moving photos to another cloud
 
@@ -35,7 +35,7 @@ If you choose to send feedback from the app's settings, the app opens your own e
 
 ## Purchases
 
-If the app offers a subscription or in-app purchase, payment is processed by Apple. We do not receive your name, payment card or Apple Account details. Apple only confirms to the app which purchase is active.
+The Declutter Pro subscription is sold and processed by Apple. We do not receive your name, payment card or Apple Account details. Apple only confirms to the app, on your device, which subscription is active. The number of items you removed with the free version is stored on your device and is not sent to us.
 
 ## What we do not do
 
@@ -81,7 +81,7 @@ Aplikacja prosi o dostęp do biblioteki Zdjęć, aby znaleźć duplikaty, podobn
 
 ## Dane przechowywane na urządzeniu
 
-Aby działać szybciej, aplikacja przechowuje na urządzeniu: wyniki analizy zdjęć (pamięć podręczną), ustawienia, listę elementów, które postanowiłeś zostawić, statystyki odzyskanego miejsca oraz informacje o plikach przeniesionych do innej chmury. Dane te nie opuszczają urządzenia i znikają po usunięciu aplikacji. Pamięć analizy możesz też wyczyścić w ustawieniach aplikacji.
+Aby działać szybciej, aplikacja przechowuje na urządzeniu: wyniki analizy zdjęć (pamięć podręczną), ustawienia, listę elementów, które postanowiłeś zostawić, statystyki odzyskanego miejsca, liczbę elementów usuniętych w wersji darmowej oraz informacje o plikach przeniesionych do innej chmury. Dane te nie opuszczają urządzenia i znikają po usunięciu aplikacji. Pamięć analizy możesz też wyczyścić w ustawieniach aplikacji.
 
 ## Przenoszenie zdjęć do innej chmury
 
@@ -93,7 +93,7 @@ Jeśli zdecydujesz się wysłać uwagi z ustawień aplikacji, otworzy się Twoja
 
 ## Zakupy
 
-Jeśli aplikacja oferuje subskrypcję lub zakupy w aplikacji, płatność obsługuje Apple. Nie otrzymujemy Twojego imienia i nazwiska, danych karty ani konta Apple. Apple jedynie potwierdza aplikacji, który zakup jest aktywny.
+Subskrypcję Declutter Pro sprzedaje i obsługuje Apple. Nie otrzymujemy Twojego imienia i nazwiska, danych karty ani konta Apple. Apple jedynie potwierdza aplikacji na Twoim urządzeniu, która subskrypcja jest aktywna. Liczba elementów usuniętych w wersji darmowej jest przechowywana na urządzeniu i nie jest do nas wysyłana.
 
 ## Czego nie robimy
 
