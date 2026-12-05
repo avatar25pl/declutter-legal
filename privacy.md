@@ -23,7 +23,9 @@ The app asks for access to your Photos library so it can find duplicates, simila
 
 ## Data stored on your device
 
-To work faster, the app keeps on your device: the results of the photo analysis (a cache), your settings, the list of items you chose to keep, statistics of space freed, the number of items removed with the free version, and records of files you moved to another cloud. This data never leaves your device and is removed when you delete the app. You can also clear the analysis cache in the app's settings.
+To work faster, the app keeps on your device: the results of the photo analysis (a cache), your settings, the list of items you chose to keep, statistics of space freed, the number of items removed with the free version, and records of files you moved to another cloud. This data is not sent to us. You can also clear the analysis cache in the app's settings.
+
+So that deleting and reinstalling the app, or using it on your other devices, doesn't reset them, your settings, the list of items you chose to keep, the statistics and the number of items removed with the free version are also saved in **your own iCloud account** (iCloud key-value storage and iCloud Keychain), when iCloud is on. Apple stores this data under Apple's privacy policy; we have no access to it. It contains no photos and no personal information. The rest, including the analysis cache, is removed when you delete the app.
 
 ## Moving photos to another cloud
 
@@ -35,7 +37,7 @@ If you choose to send feedback from the app's settings, the app opens your own e
 
 ## Purchases
 
-The Declutter Pro subscription is sold and processed by Apple. We do not receive your name, payment card or Apple Account details. Apple only confirms to the app, on your device, which subscription is active. The number of items you removed with the free version is stored on your device and is not sent to us.
+The Declutter Pro subscription is sold and processed by Apple. We do not receive your name, payment card or Apple Account details. Apple only confirms to the app, on your device, which subscription is active. The number of items you removed with the free version is stored on your device and in your iCloud account, and is not sent to us.
 
 ## What we do not do
 
@@ -81,7 +83,9 @@ Aplikacja prosi o dostęp do biblioteki Zdjęć, aby znaleźć duplikaty, podobn
 
 ## Dane przechowywane na urządzeniu
 
-Aby działać szybciej, aplikacja przechowuje na urządzeniu: wyniki analizy zdjęć (pamięć podręczną), ustawienia, listę elementów, które postanowiłeś zostawić, statystyki odzyskanego miejsca, liczbę elementów usuniętych w wersji darmowej oraz informacje o plikach przeniesionych do innej chmury. Dane te nie opuszczają urządzenia i znikają po usunięciu aplikacji. Pamięć analizy możesz też wyczyścić w ustawieniach aplikacji.
+Aby działać szybciej, aplikacja przechowuje na urządzeniu: wyniki analizy zdjęć (pamięć podręczną), ustawienia, listę elementów, które postanowiłeś zostawić, statystyki odzyskanego miejsca, liczbę elementów usuniętych w wersji darmowej oraz informacje o plikach przeniesionych do innej chmury. Dane te nie są do nas wysyłane. Pamięć analizy możesz też wyczyścić w ustawieniach aplikacji.
+
+Aby usunięcie i ponowna instalacja aplikacji albo korzystanie z niej na innych urządzeniach ich nie zerowały, ustawienia, lista elementów do zostawienia, statystyki oraz liczba elementów usuniętych w wersji darmowej są też zapisywane na **Twoim koncie iCloud** (pamięć klucz-wartość iCloud i pęk kluczy iCloud), gdy iCloud jest włączony. Dane te przechowuje Apple zgodnie ze swoją polityką prywatności; nie mamy do nich dostępu. Nie zawierają zdjęć ani danych osobowych. Pozostałe dane, w tym pamięć analizy, znikają po usunięciu aplikacji.
 
 ## Przenoszenie zdjęć do innej chmury
 
@@ -93,7 +97,7 @@ Jeśli zdecydujesz się wysłać uwagi z ustawień aplikacji, otworzy się Twoja
 
 ## Zakupy
 
-Subskrypcję Declutter Pro sprzedaje i obsługuje Apple. Nie otrzymujemy Twojego imienia i nazwiska, danych karty ani konta Apple. Apple jedynie potwierdza aplikacji na Twoim urządzeniu, która subskrypcja jest aktywna. Liczba elementów usuniętych w wersji darmowej jest przechowywana na urządzeniu i nie jest do nas wysyłana.
+Subskrypcję Declutter Pro sprzedaje i obsługuje Apple. Nie otrzymujemy Twojego imienia i nazwiska, danych karty ani konta Apple. Apple jedynie potwierdza aplikacji na Twoim urządzeniu, która subskrypcja jest aktywna. Liczba elementów usuniętych w wersji darmowej jest przechowywana na urządzeniu i na Twoim koncie iCloud, i nie jest do nas wysyłana.
 
 ## Czego nie robimy
 

@@ -26,7 +26,7 @@ The app helps you review your photo library and free up storage: it finds duplic
 
 ## 4. Free version and subscription (Declutter Pro)
 
-The app is free to download. Scanning the library, browsing, reviewing and selecting items are always free. With the free version you can remove up to 100 items in total — an item counts when it leaves your Photos library: when it is deleted, when a Live Photo is converted, or when the original is deleted after compressing a video or moving it to another cloud. The counter is kept on your device.
+The app is free to download. Scanning the library, browsing, reviewing and selecting items are always free. With the free version you can remove up to 100 items in total — an item counts when it leaves your Photos library: when it is deleted, when a Live Photo is converted, or when the original is deleted after compressing a video or moving it to another cloud. The counter is kept on your device and in your iCloud account, so deleting and reinstalling the app does not reset it.
 
 Declutter Pro is an auto-renewable subscription that removes this limit. It is offered with monthly and yearly periods; the price, the period and any free trial are shown in the app before you buy. If you buy it:
 
@@ -83,7 +83,7 @@ Aplikacja pomaga przejrzeć bibliotekę zdjęć i zwolnić miejsce: znajduje dup
 
 ## 4. Wersja darmowa i subskrypcja (Declutter Pro)
 
-Aplikację można pobrać za darmo. Skanowanie biblioteki, przeglądanie i zaznaczanie są zawsze darmowe. W wersji darmowej możesz usunąć łącznie do 100 elementów — element liczy się, gdy znika z biblioteki Zdjęć: gdy zostanie usunięty, gdy Live Photo zostanie zamienione na zwykłe zdjęcie albo gdy oryginał zostanie usunięty po kompresji filmu lub przeniesieniu do innej chmury. Licznik jest przechowywany na Twoim urządzeniu.
+Aplikację można pobrać za darmo. Skanowanie biblioteki, przeglądanie i zaznaczanie są zawsze darmowe. W wersji darmowej możesz usunąć łącznie do 100 elementów — element liczy się, gdy znika z biblioteki Zdjęć: gdy zostanie usunięty, gdy Live Photo zostanie zamienione na zwykłe zdjęcie albo gdy oryginał zostanie usunięty po kompresji filmu lub przeniesieniu do innej chmury. Licznik jest przechowywany na Twoim urządzeniu i na Twoim koncie iCloud, więc usunięcie i ponowna instalacja aplikacji go nie zerują.
 
 Declutter Pro to automatycznie odnawiana subskrypcja, która znosi ten limit. Jest dostępna w okresie miesięcznym i rocznym; cena, okres i ewentualny bezpłatny okres próbny są widoczne w aplikacji przed zakupem. Jeśli ją wykupisz:
 
